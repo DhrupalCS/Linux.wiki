@@ -31,3 +31,25 @@
 * Isn't that cool? So no one company is actually holding the code and making you do what it can do without making any changes. So just like windows, you cannot make any changes in windows code. You have to work with how Microsoft gives you the operating system.
 
 * Another thing to note is, as you know, Mac operating system cannot be installed on any other hardware except Apple hardware, right? So just like that, Unix is also or only installed on certain hardware. But when we're talking about Linux, you could install Linux pretty much on every hardware running AMD or Intel processor.
+
+
+### Linux Flavours
+
+![image](https://github.com/user-attachments/assets/4f04e199-43bc-4082-a063-c4e42668c41e)
+
+
+* The first one is **Ubuntu**, or sometimes people call it Ubuntu, one of the most popular distributions, especially for those new to Linux. It is based on Debian,it provides a user-friendly experience,and is backed by Canonical Limited.
+* Then the next one is **Fedora**, sponsored by Red Hat,it is known for its cutting-edge features and innovations.Fedora Workstation is used for desktop users,Fedora Server, and Fedora Silverblue, used as a version that does not change, these are some of its flavors. 
+* Then **Debian**, a community-driven project known for its stability, provides the foundation for many other distributions, including Ubuntu.
+* Then we have **Red Hat Enterprise Linux**, in short, RHEL, a commonly backed distribution from Red Hat designed for businesses and enterprises.Provides long-term support, stability, and enterprise-level features. A lot of companies, I would say about, roughly about 70 to 80% of the corporate environment uses RHEL.
+* Then we have **CentOS** or Cent O S,a free and open-source clone of RHEL, designed to provide a similar experience without the associated costs. However, its direction has changed after CentOS 8, with the introduction of CentOS Stream.
+* Then **Arch Linux**, a rolling release system that's known for its simplicity, and customization. Users build their system from the ground up, choosing components they desire. It has a well-known version name Manjaro, that tries to make using Arch simpler.
+* Then the next one is **openSUSE**, it comes in two main flavors, Tumbleweed, which is the rolling release, and Leap, which is a regular release and is sponsored by SUSE Linux.
+* The next one is **Linux Mint**. Based on Ubuntu, it provides a more detailed and traditional desktop experience. It comes with built-in special tools to play media.
+* Then the next one is **Gentoo**, a source-based distribution, where users compile software from source code, highly customizable and optimized for the user's specific hardware.
+* Then comes the next one, which is **Slackware**. One of the oldest distribution known for its simplicity and minimalism.
+* The next one is **Alpine Linux**, a lightweight distribution designed for security, simplicity and resource efficiency, making it popular for containerized applications.
+* Then the last one, but not the least one, because there are a lot more, **Kali Linux** a distribution designed for digital forensics and penetration testing. These are just some of the many Linux distributions available. Each distribution has its unique features, strengths, target audience, and philosophy. The right distribution for a user, typically depends on their needs, preferences, and intended use case.
+
+* Now, if you are getting into Linux and you wanted to actually, your end goal is to get a job in Linux, in corporate world, then I would strongly recommend that you go with CentOS, which is the exact replica of Red Hat Enterprise Linux, and is mostly used in all the corporate world.
+
