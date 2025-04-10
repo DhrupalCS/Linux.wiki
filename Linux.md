@@ -76,36 +76,15 @@
 
 * Then the **cost**. Well, **Linux **is completely free. Yes. Wherever, uh, whichever flavor that you want to download, install is completely free. Now, if you're thinking, hey, wait a second. How about Red hat? I heard you have to pay for the red hat. Well, let me clarify this. To download and install the Red hat ISO image and operating system. It is completely free. But if you want to use its subscription and support only, then you will have to pay for Red hat. **Windows**. Of course, we all know you have to pay for it every time you buy a computer or a laptop. It comes with windows and you probably thinking, I don't have to pay for windows. Well, you do, because your cost that you paid for your computer is actually included with the windows software.
 * **User interface**. Uh, **Linux**, there are different desktop environments like genome D KDE, and xfce available in Linux. Each provides different user interface to users. The users have the choice of GUI and even can further customize it. But let me tell you one thing. In corporate environment, the Linux operating systems that are installed on those servers do not have graphical user interface. Yes, they are the administrators or engineers.They manage and run Linux using command line interface. **Windows**. There is a standard GUI amongst all the windows versions. We all know that it is user friendly for an average users. It is less customizable than Linux of course.
-* **Command line interface**
+* **Command line interface** I was saying, uh, Linux console is at very core of Linux, very strong terminal applications and much more support in field of scripting come under this category. When we talk about windows it does have command prompt and PowerShell, but most users and administrators will do many things through the GUI. PowerShell is very powerful, but it is not as common used by regular users.
+* **Software installation and package management** in Linux. Software is generally installed using package managers like APT, yum or Pacman, which are designed to handle dependency within windows. Software is mostly installed using standalone executable like. Exe file. You have to have it on your computer and double click it and run it. Otherwise you from Microsoft's store as well. You could download it. So installation often needs manual handling of dependencies. In Linux you could just run it and it will do everything for you. The download install for you.
+* **Security** Linux due to being open source and developed with a robust permission systems and having fewer users, Linux is generally considered the most secure in that it is seldom ever at risk from A malware? Yes it is. In short, it is a lot more secure than many other operating system windows. As you are part of the large user base for windows, you become a more likely target of malware. But I tell you this Microsoft has significantly enhanced windows security, of course, through utilities such as like a Windows Defender. Although still somewhat more vulnerable than Linux.
+* **System stability and performance** Uh, Linux. This operating system is known for its stability and performance. It can efficiently run not only on new hardware, but also on older hardware. It is mostly used in servers and systems with a long uptime rating. Yes, that's the beauty of Linux, because you could install and run Linux for months and years without having to reboot it. Okay, when it comes to windows, although windows is stable, it tends to slow down after some time due to registry bloat, Mentation and other issues like background processes, updates that keep on increasing.
+* **File system** in use by Linux or ext4, ZFS and btrfs. It's considered everything as a file that includes all the hardware devices to its directory. Structure is hierarchical, beginning from the root which is slash. Now in windows, the primary file system in use by windows are NTFS and Fat32. It uses drive letters and separate the file system from the user data into different directories.
 
-I was saying, uh, Linux console is at very core of Linux, very strong terminal applications and much
-
-more support in field of scripting come under this category.
-
-When we talk about windows it does have command prompt and PowerShell, but most users and administrators
-
-will do many things through the GUI.
-
-PowerShell is very powerful, but it is not as common used by regular users.
-
-All right, let's talk about the software installation and package management in Linux.
-
-Software is generally installed using package managers like APT, yum or Pacman, which are designed
-
-to handle dependency within windows.
-
-Software is mostly installed using standalone executable like.
-
-Exe file.
-
-You have to have it on your computer and double click it and run it.
-
-Otherwise you from Microsoft's store as well.
-
-You could download it.
-
-So installation often needs manual handling of dependencies.
-
-In Linux you could just run it and it will do everything for you.
-
-The download install for you.
+### Quiz
+* What is Linux? --> It is an Operating System.
+* Which one of the following is correct? --> Hardware --> operating system --> applications. 
+> because it represents the logical hierarchy of interactions in a computer system. Hardware provides the foundation, the operating system manages hardware and system resources, applications run on the operating system, and users interact with these applications.
+* Unix was first developed in which decade? --> 1970-1980
+*  Who came up with Linux? - Linus Torvalds
