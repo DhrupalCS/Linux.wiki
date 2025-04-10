@@ -88,3 +88,76 @@
 > because it represents the logical hierarchy of interactions in a computer system. Hardware provides the foundation, the operating system manages hardware and system resources, applications run on the operating system, and users interact with these applications.
 * Unix was first developed in which decade? --> 1970-1980
 *  Who came up with Linux? - Linus Torvalds
+* Unix is mostly used by? - Oracle/Sun, HP-UX, AIX
+* The answer "All of the above" is correct because all the listed statements are accurate: MAC operating systems are exclusive to Apple hardware, CentOS is equivalent to Redhat but lacks technical support, and Windows cannot run on SPARC processors. This aligns with understanding compatibility and support differences in operating systems, fostering foundational Linux and OS knowledge.
+
+### History of Unix/Linux 
+
+* 1965 Bell Laboratories joins with MIT and General Electric in the development effort for the new  operating system, Multics, which would provide multi user, multi-processor, and multi-level (hierarchical) file system, among its many forward-looking features. 
+* 1969 AT&T was unhappy with the progress and drops out of the Multics project. Some of the Bell Labs programmers who had worked on this project, Ken Thompson, Dennis Ritchie, Rudd Canaday, and Doug McIlroy designed and implemented the first version of the Unix File System on a PDP-7 along with a few utilities. It was given the name UNIX by Brian Kernighan as a pun on Multics. 
+* 1971 The system now runs on a PDP-11, with 16Kbytes of memory, including 8Kbytes for user programs and a 512Kbyte disk. Its first real use is as a text processing tool for the patent department at Bell Labs. That utilization justified further research and development by the programming group. UNIX caught on among programmers because it was designed with these features: 
+• programmers environment 
+• simple user interface 
+• simple utilities that can be combined to perform powerful functions 
+• hierarchical file system 
+• simple interface to devices consistent with file format 
+• multi-user, multi-process system 
+• architecture independent and transparent to the user. 
+* 1973 Unix is re-written mostly in C, a new language developed by Dennis Ritchie. Being written in this high-level language greatly decreased the effort needed to port it to new machines. 
+* 1974 Thompson and Ritchie publish a paper in the Communications of the ACM describing the new Unix OS. This generates enthusiasm in the Academic community which sees a potentially great teaching tool for studying programming systems development. Since AT&T is prevented from marketing the product due to the 1956 Consent Decree they license it to Universities for educational purposes and to commercial entities. 
+* 1977 There are now about 500 Unix sites world-wide. 
+* 1980 BSD 4.1 (Berkeley Software Development) 
+* 1983 SunOS, BSD 4.2, SysV 
+* 1984 There are now about 100,000 Unix sites running on many different hardware platforms, of vastly different capabilities. 
+* 1988 AT&T and Sun Microsystems jointly develop System V Release 4 (SVR4). This would later be 
+developed into UnixWare and Solaris 2. 
+* 1993 Novell buys UNIX from AT&T 
+* 1994 Novell gives the name "UNIX" to X/OPEN 
+* 1995 Santa Cruz Operations buys UnixWare from Novell. Santa Cruz Operations and Hewlett-Packard announce that they will jointly develop a 64-bit version of Unix. 
+* 1996 International Data Corporation forecasts that in 1997 there will be 3 million Unix systems shipped world-wide.
+
+### Inside Linux 
+* **Kernel**
+o The core of the UNIX system. Loaded at system start up (boot). Memory-resident control 
+program.  
+o Manages the entire resources of the system, presenting them to you and every other user 
+as a coherent system. Provides service to user applications such as device management, 
+process scheduling, etc.  
+* Example functions performed by the kernel are:  
+ Managing the machine's memory and allocating it to each process.  
+ Scheduling the work done by the CPU so that the work of each user is carried out 
+as efficiently as is possible.  
+ Accomplishing the transfer of data from one part of the machine to another  
+ Interpreting and executing instructions from the shell  
+ Enforcing file access permissions  
+o You do not need to know anything about the kernel in order to use a UNIX system. These 
+details are provided for your information only.  
+* **Shell**
+o Whenever you login to a Unix system you are placed in a shell program. The shell's 
+prompt is usually visible at the cursor's position on your screen. To get your work done, 
+you enter commands at this prompt.  
+o The shell is a command interpreter; it takes each command and passes it to the operating 
+system kernel to be acted upon. It then displays the results of this operation on your 
+screen.  
+o Several shells are usually available on any UNIX system, each with its own strengths and 
+weaknesses.  
+* Different users may use different shells. Initially, your system adminstrator will supply a 
+default shell, which can be overridden or changed. The most commonly available shells 
+are:  
+ Bourne shell (sh)  
+ C shell (csh)  
+ Korn shell (ksh)  
+ TC Shell (tcsh)  
+ Bourne Again Shell (bash)  
+o Each shell also includes its own programming language. Command files, called "shell 
+scripts" are used to accomplish a series of tasks.  
+* **Utilities**
+o UNIX provides several hundred utility programs, often referred to as commands.  
+o Accomplish universal functions  
+ editing  
+ file maintenance  
+ printing  
+ sorting  
+ programming support  
+ online info etc.  
+o Modular: single functions can be grouped to perform more complex tasks 
