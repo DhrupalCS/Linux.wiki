@@ -180,3 +180,23 @@ o Modular: single functions can be grouped to perform more complex tasks
  Ubuntu Linux - A popular variant of Linux used with PC and IBM compatible computers. 
  Google Android - operating system used with Android compatible phones. 
  iOS - Operating system used with the Apple iPhone.
+
+### Various Parts of an Operating System
+
+![image](https://github.com/user-attachments/assets/4501f786-d2be-4ac5-99e1-640fc3d280bc)
+
+![image](https://github.com/user-attachments/assets/1a8600cf-69ea-48a3-8bf8-480e13c6108b)
+
+![image](https://github.com/user-attachments/assets/d962c085-a1b3-472a-b86c-107127a10931)
+
+![image](https://github.com/user-attachments/assets/923c76be-65d1-4fc1-82fe-528b3546c362)
+
+
+### Virtual Memory
+
+![image](https://github.com/user-attachments/assets/a5e584c6-5f86-463d-87d8-34a4fa58740e)
+
+
+[Module+1.pdf](https://github.com/user-attachments/files/19731838/Module%2B1.pdf)
+
+
