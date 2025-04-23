@@ -54,4 +54,16 @@
 3. Network Boot
 
 ### Create a Virtual Machine
+* By adding plus sign on Oracle Virtual Box
 
+### Download & Install Linux(CentOS)
+
+
+
+
+### Ubuntu
+* https://ubuntu.com/download/desktop
+
+### Virtual Box Snapshots
+* Poweroff that machine & Add snapshot. It would just remind me that when I did my first installation of my Linux VM, this is the first time. I took the snapshot. Click okay.It's going to take the snapshot right away. Boom. It's done. Okay.
+* Now again, as I said, a week, two weeks, three weeks or month two months. Now from now you make a mistake and somehow you are not able to boot up your Linux machine. All you have to do is come back, click here and click on restore. Your machine will come back to its original state when from the day like today, you did the installation and it will help you a lot. Instead of spending so much time just trying to troubleshoot the issue of booting up your Linux machine.
