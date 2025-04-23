@@ -67,3 +67,11 @@
 ### Virtual Box Snapshots
 * Poweroff that machine & Add snapshot. It would just remind me that when I did my first installation of my Linux VM, this is the first time. I took the snapshot. Click okay.It's going to take the snapshot right away. Boom. It's done. Okay.
 * Now again, as I said, a week, two weeks, three weeks or month two months. Now from now you make a mistake and somehow you are not able to boot up your Linux machine. All you have to do is come back, click here and click on restore. Your machine will come back to its original state when from the day like today, you did the installation and it will help you a lot. Instead of spending so much time just trying to troubleshoot the issue of booting up your Linux machine.
+
+
+[CentOS+Installation+Guide.pdf](https://github.com/user-attachments/files/19872656/CentOS%2BInstallation%2BGuide.pdf)
+[Changing-from-32-to-64bit.pdf](https://github.com/user-attachments/files/19872676/Changing-from-32-to-64bit.pdf)
+[Keyboard+Keys+and+Their+Explanation.pdf](https://github.com/user-attachments/files/19872677/Keyboard%2BKeys%2Band%2BTheir%2BExplanation.pdf)
+[Module+2.pdf](https://github.com/user-attachments/files/19872678/Module%2B2.pdf)
+[Oracle+Virtual+Box+User+Manual.pdf](https://github.com/user-attachments/files/19872679/Oracle%2BVirtual%2BBox%2BUser%2BManual.pdf)
+[Red_Hat_Enterprise_Linux-7-Installation_Guide-en-US.pdf](https://github.com/user-attachments/files/19872680/Red_Hat_Enterprise_Linux-7-Installation_Guide-en-US.pdf)
