@@ -33,3 +33,16 @@
 ### Introduction to Linux File System
 
 ![image](https://github.com/user-attachments/assets/64b406a0-efe0-4f79-beb0-fc04e26c1a59)
+
+![image](https://github.com/user-attachments/assets/ab644dc0-e009-4c83-835f-97d152a1523d)
+
+![image](https://github.com/user-attachments/assets/f59eef5b-ea7d-4df7-a1be-16f2bcd92063)
+
+![image](https://github.com/user-attachments/assets/c4fb877c-58a5-4ec6-80ea-bcddf23ffc5d)
+
+### FileSystem Struc### ture and Description
+
+![image](https://github.com/user-attachments/assets/79282196-0f97-4916-bc42-42f036e074c0)
+
+![image](https://github.com/user-attachments/assets/f6141596-491b-4177-89bc-7e218165b9af)
+
