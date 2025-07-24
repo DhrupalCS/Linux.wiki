@@ -46,3 +46,10 @@
 
 ![image](https://github.com/user-attachments/assets/f6141596-491b-4177-89bc-7e218165b9af)
 
+### Navigating File System
+
+<img width="1170" height="591" alt="image" src="https://github.com/user-attachments/assets/131ffa67-9ccb-4eae-9cb2-61ec21a079c5" />
+
+* cd - Change Directory
+* pwd - Print Working Directory
+* ls - Listing
