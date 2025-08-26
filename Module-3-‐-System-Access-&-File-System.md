@@ -53,3 +53,26 @@
 * cd - Change Directory
 * pwd - Print Working Directory
 * ls - Listing
+
+* su - When need to Switch User
+
+<img width="558" height="551" alt="image" src="https://github.com/user-attachments/assets/7be98554-c6ae-4f82-b28a-0b46ece2f328" />
+
+* So here i wrote cd & then pwd.
+* So i wrote cd / means i came to / Directory & then i check pwd so it comes that /, i'm in / directory.
+* Now want to know what others in / dirctory so for that i need to write ls -l.
+
+<img width="759" height="308" alt="image" src="https://github.com/user-attachments/assets/50461fac-876c-4124-a488-311d2db3a33c" />
+
+* There was a folder named boot in / directory so to check what's in that.
+
+<img width="759" height="68" alt="image" src="https://github.com/user-attachments/assets/b1322bc2-b31f-4f0d-8cf1-56108646613b" />
+
+* Where it starts with -, means it is a file
+* Where it starts with d, means directory or a folder
+
+<img width="206" height="68" alt="image" src="https://github.com/user-attachments/assets/5f23c476-252c-405f-84f1-03f47b944c5f" />
+
+* Now i want to go to root directory which is /.
+* Total 2 ways - 1. cd / & cd .. means it will take to last directory which was / only.
+
