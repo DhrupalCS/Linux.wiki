@@ -74,5 +74,6 @@
 <img width="206" height="68" alt="image" src="https://github.com/user-attachments/assets/5f23c476-252c-405f-84f1-03f47b944c5f" />
 
 * Now i want to go to root directory which is /.
-* Total 2 ways - 1. cd / & cd .. means it will take to last directory which was / only.
+* Total 2 ways - 1. cd / means it will take to / directory & cd .. means it will take to last directory or 1 directory back which was / only.
 
+<img width="220" height="107" alt="image" src="https://github.com/user-attachments/assets/1c6ed899-4fa9-4f9b-9cad-0ccfae301bbb" />
