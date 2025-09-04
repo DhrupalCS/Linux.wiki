@@ -74,6 +74,55 @@
 <img width="206" height="68" alt="image" src="https://github.com/user-attachments/assets/5f23c476-252c-405f-84f1-03f47b944c5f" />
 
 * Now i want to go to root directory which is /.
-* Total 2 ways - 1. cd / means it will take to / directory & cd .. means it will take to last directory or 1 directory back which was / only.
+* Total 2 ways - 1. cd / means it will take to / directory & cd .. means it will take to last directory or 1 directory back which was / only. / = means 'Root'.
 
 <img width="220" height="107" alt="image" src="https://github.com/user-attachments/assets/1c6ed899-4fa9-4f9b-9cad-0ccfae301bbb" />
+
+* Now after coming to root, when i write again cd and enter it shows the same no effect. But when i check with pwd, it shows Linux1. Means By which we logged in. You can check by whoami.
+
+<img width="209" height="158" alt="image" src="https://github.com/user-attachments/assets/ba1d7860-9d6d-43bf-bb03-c6e5087eda93" />
+
+* When we want to go to a particular drive, can write like cd /home.
+
+### Linux File & Directory Properties
+
+<img width="1230" height="615" alt="image" src="https://github.com/user-attachments/assets/a5491a4a-d19c-480f-8e8f-9c1dc46320f3" />
+
+### What is Root
+
+<img width="842" height="643" alt="image" src="https://github.com/user-attachments/assets/5e5f2da7-6093-4948-940e-b6928dbe4118" />
+
+### Changing Password
+
+<img width="1188" height="505" alt="image" src="https://github.com/user-attachments/assets/e5586eed-2c7f-4971-826e-444936891771" />
+
+### File System Path
+
+<img width="1221" height="641" alt="image" src="https://github.com/user-attachments/assets/1828d6b8-45b7-455f-9681-2d168aab703a" />
+
+### Creating Files & Directories
+
+<img width="765" height="456" alt="image" src="https://github.com/user-attachments/assets/5e337bc5-6c3b-47fc-be4e-5b30da8df9e8" />
+
+* touch - The touch command creates a file that is ofcourse an empty file.
+* cp - The second way to create a file is if you are copying an existing file and creating a new file at the destination location.
+* vi - the third way to create a file is through vi or vim command. Now, vi is our editor.
+
+* Now, creating directories, the easiest way to create a directory in the command line is mkdir, which is a make directory.
+
+* Check whoami, then check pwd, should be own user then create file by writing touch jerry and then check ls -l, yes created, same can create tom and etc.
+* Now I use the option LS minus L, which is a list, all files and directories in alphabetical order
+
+<img width="397" height="228" alt="image" src="https://github.com/user-attachments/assets/9047b0e9-c513-4e6c-923b-e0f87e53f91c" />
+
+* Now I use the option LS minus L, which is a list, all files and directories in alphabetical order. Now, if you wanted to list all the files or directories that are created when it was last modified, you will use the command LS space minus LTR, which means it gives you everything by the timely order and in reverse. So meaning the oldest one at the top and the newest one at the bottom.
+
+<img width="406" height="311" alt="image" src="https://github.com/user-attachments/assets/fdd9544d-b0d7-405c-a673-a8a024cc7e99" />
+
+* Now please note that these files that we created can be changed, renamed, or moved,
+
+* cp jerry j1 means it'll create a copy of jerry file with the name of j1. So created 2 copy file of jerry named j1,j2.
+
+<img width="406" height="350" alt="image" src="https://github.com/user-attachments/assets/be945540-ed42-4eae-b6c3-f12dacaed046" />
+
+* Third method is vi or vim editor
