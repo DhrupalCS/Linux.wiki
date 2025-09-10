@@ -126,3 +126,19 @@
 <img width="406" height="350" alt="image" src="https://github.com/user-attachments/assets/be945540-ed42-4eae-b6c3-f12dacaed046" />
 
 * Third method is vi or vim editor
+* write - vi Space Homer = 'vi homer' & enter. It'll open new editor.
+* shift colon W as in write, Q as in quite, and exclamation point, which is also referred as bang in Linux. Okay, now hit enter the file Homer is created. ':wq!' & you'll come to your linux editor.
+* how do you verify it? - Let's use our command LS minus LTR.
+* Touch cmd is used to create a new file. ' touch file1'. So we can create multiple files like 'touch f1 f2 f3', 3 files will be created.
+
+* to make a directory write 'mkdir Folder'
+* check by ls -ltr, it'll created as a directory. Also can write like touch 'mkdir f1 f2 f3'
+
+<img width="419" height="462" alt="image" src="https://github.com/user-attachments/assets/0edc99c7-bd1b-43b5-afb4-cfcec5236821" />
+
+* So this is the way you create files and directories in your home directory. So if you try to create a directory in let's say slash or somewhere else where you do not have permission, it will tell you that you do not have sufficient rights to create that directory. So let's take the example.
+
+<img width="419" height="72" alt="image" src="https://github.com/user-attachments/assets/deb025cd-f62b-46dc-99c3-8982f6628cf5" />
+
+* this directory is the one that holds the configuration files for Linux. Okay? Once you're in that directory, and I want you to create a file here, let's call it test123 and go ahead and enter. Now it's gonna tell you, you do not have permission to create a file in there because we don't own the slash. Who owns slash? Root, the powerful root account, and you are not the root. Who are you logged in as? Well when you did who am I, then it'll tell you, you are logged in as yourself, and in this case, I'm logged in as myself.
+
