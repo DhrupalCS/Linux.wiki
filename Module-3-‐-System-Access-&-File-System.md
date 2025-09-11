@@ -142,3 +142,8 @@
 
 * this directory is the one that holds the configuration files for Linux. Okay? Once you're in that directory, and I want you to create a file here, let's call it test123 and go ahead and enter. Now it's gonna tell you, you do not have permission to create a file in there because we don't own the slash. Who owns slash? Root, the powerful root account, and you are not the root. Who are you logged in as? Well when you did who am I, then it'll tell you, you are logged in as yourself, and in this case, I'm logged in as myself.
 
+### Copying Directories
+
+<img width="1076" height="373" alt="image" src="https://github.com/user-attachments/assets/9177ff0e-3b61-43c2-a740-02b63dda76c9" />
+
+* how you could copy the directories. And the reason we wanted to do that is because if we have some configuration files in a directory, it's better that you make a copy before you go in and modify it.
