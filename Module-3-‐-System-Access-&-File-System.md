@@ -147,3 +147,5 @@
 <img width="1076" height="373" alt="image" src="https://github.com/user-attachments/assets/9177ff0e-3b61-43c2-a740-02b63dda76c9" />
 
 * how you could copy the directories. And the reason we wanted to do that is because if we have some configuration files in a directory, it's better that you make a copy before you go in and modify it.
+
+* So to do the copy of a directory, you use the same command cp, yes, to copy a directory on Linux, you have to execute the CP command with the minus R option for recursive and specify the source and destination directories to be copied. For example, CP minus R, the source folder that you're copying, and the destination where you're copying it to minus R needs to be used because if you don't use it, it will complain. It will say, Hey I cannot copy this because this is a directory.
