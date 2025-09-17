@@ -149,3 +149,9 @@
 * how you could copy the directories. And the reason we wanted to do that is because if we have some configuration files in a directory, it's better that you make a copy before you go in and modify it.
 
 * So to do the copy of a directory, you use the same command cp, yes, to copy a directory on Linux, you have to execute the CP command with the minus R option for recursive and specify the source and destination directories to be copied. For example, CP minus R, the source folder that you're copying, and the destination where you're copying it to minus R needs to be used because if you don't use it, it will complain. It will say, Hey I cannot copy this because this is a directory.
+
+<img width="781" height="469" alt="image" src="https://github.com/user-attachments/assets/75b0ae2c-2b95-4327-aa6c-0cf986be843c" />
+
+* First we'll create a dir 'mkdir config', directory created. Then 'cd config' so will go into that directory, now create files 'touch a.con b.con c.con'. Files created. come outside 'cd'. Now copy directory 'cp -R config /tmp config-bak'. Config - name of directory which we wanna copy. /tmp - where we want to copy. config-bak - new name of that directory.
+
+* So recursive(-R) also indicates the command that you are copying a directory plus it's telling it copy the sub folder in that directory and the sub files or the files within that sub folders.
